@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Biscooti 🤍</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Page 1 -->
+<section id="page1" class="page active pink">
+    <h1>🤍 Happy Birthday Biscooti 🤍</h1>
+    <button onclick="showPage(2)">Open Your Surprise ✨</button>
+</section>
+
+<!-- Page 2 -->
+<section id="page2" class="page pink">
+    <h2>Do you wanna see what I made?</h2>
+    <button onclick="showPage(3)">YES 😍</button>
+</section>
+
+<!-- Page 3 -->
+<section id="page3" class="page pink">
+    <h2>👀 Have a look on it</h2>
+    <button onclick="showPage(4)">Open</button>
+</section>
+
+<!-- Page 4 -->
+<section id="page4" class="page black">
+    <button onclick="turnOnLight()">Turn On Light 💡</button>
+</section>
+
+<!-- Main Page -->
+<section id="page5" class="page light hidden">
+
+    <button id="musicBtn" onclick="playMusic()">🎵 Play Music</button>
+
+    <button id="decorBtn" class="hidden"
+    onclick="decorate()">
+        🎈 Decorate
+    </button>
+
+    <button id="cakeBtn" class="hidden"
+    onclick="showCake()">
+        🎂 Cut Cake
+    </button>
+
+    <div id="decor"></div>
+
+    <div id="balloons"></div>
+
+    <div id="cakeBox" class="hidden">
+        <img id="cake" src="cake.png">
+        <div id="cutLine"></div>
+    </div>
+
+</section>
+
+<!-- Fireworks -->
+<canvas id="fireworks"></canvas>
+
+<!-- Popup -->
+<div id="popup" class="hidden">
+    <div class="paper">
+
+        <h2>Happy Birthday, Biscooti!🤍🧿</h2>
+
+        <div class="msg">
+
+            <p>
+            You are one of the most caring,
+            genuine, and strong people I know.
+            </p>
+
+            <p>
+            I know you overthink a lot and feel things deeply,
+            but that's also what makes you such a beautiful person.
+            </p>
+
+            <p>
+            Your heart is full of kindness,
+            and you always care about the people around you.
+            </p>
+
+            <p>
+            On your special day, I hope you give yourself
+            the same love and understanding that you give to others.
+            </p>
+
+            <p>
+            Don't let worries steal your happiness.
+            Trust yourself more, smile more,
+            and remember that you are enough exactly as you are.
+            </p>
+
+            <p>
+            Thank you for being such an amazing friend.
+            I’m grateful for all the memories we've shared
+            and excited for many more to come.
+            </p>
+
+            <p>
+            Wishing you a year full of peace,
+            happiness, success,
+            and countless reasons to smile.
+            </p>
+
+            <p>
+            Happy Birthday! 🤍💗
+            </p>
+
+        </div>
+
+    </div>
+</div>
+
+<audio id="music" src="music.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
